@@ -2,7 +2,7 @@
 # Modyfikacje
 ## Modyfikacje BOK
 ### Mod-BOK-1 
-Kolumna rabat na fakturze sprzedaży [BOK-1](/Home)
+Kolumna rabat na fakturze sprzedaży [BOK-1](https:\\Home.html)
 ## MOdydikacje FK1
 * ugyu  
 kfssdh 
